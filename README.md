@@ -4,7 +4,9 @@ This repository publishes the standalone offline verification, bytecode qualific
 
 The playable `.rbxl` binaries and proprietary gameplay sources remain in a separate private repository. The `tools/` suite here—built using Node.js built-ins, a PowerShell bootstrap, and pinned Luau `0.744` binaries—was architected and iteratively hardened through a two-tier planner/executor multi-agent workflow to enforce deterministic quality gates outside the model's context window.
 
-Special shout out to Lauren Tan, who developed ideas I used along the way, specifically her Dune Architecture and pstack.
+Special shout out to Lauren Tan, who developed ideas I used along the way, specifically her Dune Architecture and pstack.  
+
+And - a big thank you to my sons, who inspired me to learn how to do all of this in a likely futile effort to impress them.
 
 ## Why This Harness Exists
 
