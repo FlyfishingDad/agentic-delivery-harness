@@ -1,0 +1,32 @@
+{
+  "node": {
+    "version": "v24.22.3",
+    "url": "https://nodejs.org/dist/v24.22.3/win-x64/node.exe",
+    "sha256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+    "license": "https://github.com/nodejs/node/blob/v24.22.3/LICENSE",
+    "licenseSha256": "5888dbb9a1d2b18f2c3e6c5f6af1b39de658372b402a0577b002777f14c62ace"
+  },
+  "luau": {
+    "version": "0.744",
+    "url": "https://github.com/luau-lang/luau/releases/download/0.744/luau-windows.zip",
+    "sha256": "fde3e22c557aac6afe20a34e8050b7d8c290fa42638c04274a307ed5d0ef0db8",
+    "license": "https://github.com/luau-lang/luau/blob/0.744/LICENSE.txt",
+    "files": {
+      "luau.exe": "05f090ac5c2d18640337f9d3ac0f06b3a3abc46ce93e4982e8fe7128b5026cba",
+      "luau-compile.exe": "f2169d47e5880caf54cf81d702c9173aaa37579293000b64ace43be699f1ceed",
+      "luau-ast.exe": "a612fcdb4ed1878d1e4174d9f3bdfa7d32badeda737d20f53721f52884f1634f",
+      "luau-analyze.exe": "3e7a2814a323aaa231a29fad865cca613f1d52899f7d0551434b2f7cbd1ec858"
+    },
+    "licenseSha256": "c7c6f287cc2594eec205aac1a5561d2a9d12c375483aff6b32f379da99544f84"
+  },
+  "binder": {
+    "sha256": "93c55a38d8fce479e30581538aa3d1e79dd48757bdea14abd73878b4a5a339f3",
+    "source": "LB42-Persistence-Continuation/Tools/Bind.cjs as called by LB52B-work/build.cjs and finish-presentation.py"
+  },
+  "git": {
+    "version": "2.56.0.windows.4",
+    "installer": "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.4/Git-2.56.0.4-64-bit.exe",
+    "sha256": "4961a4a8cc778d8b6e00a5819e5fe4d078b754555aff7aedc2d77a5d74c2de80",
+    "license": "GPL-2.0; install separately. https://git-scm.com/about/free-and-open-source"
+  }
+}

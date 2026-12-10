@@ -1,0 +1,1199 @@
+[
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "StarterPlayer.StarterPlayerScripts.ScenarioClient",
+    "class": "LocalScript",
+    "TestLab": "baa6d8d295a70aa7cc088e8d989e9e259624b3d5bb9c1574a3c43e78395a7e6c",
+    "Main": "69f70dad460a1f699c95ffe99375e3d130218fc13b6a2e336c6cca37906d9c6e",
+    "reason": "Main disables ScenarioClient at this exact binding. Lab retains the ScenarioClient implementation for its restricted testing route."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "StarterPlayer.StarterPlayerScripts.TestSaves",
+    "class": "LocalScript",
+    "TestLab": "ce0afd94fdc99d2092b7011a8307bf92590514c70873b7daf04ca13f310d035d",
+    "Main": "69f70dad460a1f699c95ffe99375e3d130218fc13b6a2e336c6cca37906d9c6e",
+    "reason": "Main disables TestSaves at this exact binding. Lab retains the TestSaves implementation for its restricted testing route."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.Match",
+    "class": "ModuleScript",
+    "TestLab": "7e6129e190ab0e6cc74cf93700344fe8ff736688b3016eed47a2569b89308c6b",
+    "Main": "01a9e4943077d85408850bc2a602fbefcfce53653cef91a62dbb11037da2f517",
+    "reason": "Main gates encounter, wave and reward state on durable checkpoints."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.LabUI",
+    "class": "ModuleScript",
+    "TestLab": "61b43185d82b73701b4ffaca77db61116d95361e4dac8bd41fa9d0b5510b8059",
+    "Main": "3fdf64e3bb7cd395aa64d283d1a8dd563ccc62558fb1b078d206a923409539bc",
+    "reason": "Main renderer compatibility methods are inert. Lab renders authorized controls."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.ChapterUI",
+    "class": "ModuleScript",
+    "TestLab": "26c43e7201220deb58011cdebe03837c24f6f7b6af77196cdf54205829114935",
+    "Main": "73a60b56e24848cc390345f9ee71d138c5d2891bb2769ad0faa6aec49419bba6",
+    "reason": "Main campaign rules and cleanup differ from Lab alpha notes and fixture panels."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.TowerStorageUI",
+    "class": "ModuleScript",
+    "TestLab": "1c22ec0fe6034b2553ff177bb213011f36c3179f2f624f7258fdc328865fa836",
+    "Main": "f6bb8efb44de3b3245cf54e9d33272d2bc06974bcac965d8ef231fef3ebf29a6",
+    "reason": "Lab registers the storage toggle for the scenario driver."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.ChapterTravelUI",
+    "class": "ModuleScript",
+    "TestLab": "d9f2ac74a9f6190fac2b65cdf8c65557ec23497e4a9a799010c06565fc12c0d3",
+    "Main": "1a2b06f10657ccb61082cc0d38179e30fb203f5689fb0b1233919216d21f6bc3",
+    "reason": "Lab keeps its diagnostic chapter placeholder. Main removes the ordinary travel cover."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.ChapterBoss19",
+    "class": "ModuleScript",
+    "TestLab": "92346f0ae3b9d210fddede31738cb7c92ac992453a850a66fad186e9d3e3e4e3",
+    "Main": "a5042b4441aa19504c82ab8f87e985b29aafc37aa3e593cd34b0168535ec3cfe",
+    "reason": "Main checks durable encounter gates before Ginger or Daisy transitions."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.ChapterBossRewards",
+    "class": "ModuleScript",
+    "TestLab": "b98b04b060f1152293749ae1dd125f2130a837dc576a98bf847a7c9eac6dcf0f",
+    "Main": "a52ac4a263d7632c9a47f4712f2826e864100fb733b4b3fb486acd6f5d4a2488",
+    "reason": "Main requires an admitted durable run identity for awards. Lab supports its session fallback."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.ScenarioActions",
+    "class": "ModuleScript",
+    "TestLab": "d44206d35c666e184efcaee3beda52cb6ceeec934950f3a8b16f2ad58bac54b4",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioActions at this exact binding. Lab retains the ScenarioActions implementation for its restricted testing route."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerScriptService.FelineIntuition",
+    "class": "ModuleScript",
+    "TestLab": "3f1dcafbd9be59e31711cb75c9f6e888862ad13ef5faa4eb798d37c56b28106f",
+    "Main": "4913e32a8f2d6c4c5e650970e8f94d28475010670918b4742c8a43fc1c54beaa",
+    "reason": "Main uses the canonical ledger writer with generation fencing. Lab uses its role-specific adapter."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerScriptService.AccountProgression",
+    "class": "ModuleScript",
+    "TestLab": "a8615105ac43a06c1e60f77ca6f2322307ac0dbaa6df25cfefa2a092ec834fba",
+    "Main": "5ca0bda825eaebaa36b2dd952d5f5d074e634f7af149e5047eb9fc473f115451",
+    "reason": "Main checks canonical ownership while Lab also checks pending per-account selections."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerScriptService.AccountProgressionStorage",
+    "class": "ModuleScript",
+    "TestLab": "974015dab321ce720ce7954dda36a604d33334e7073bc4dfd856b82c0c6f93f8",
+    "Main": "59f25393ef2484787c054f4feb768664fadb8cb0a5821c223ecee2fb5805a6cc",
+    "reason": "Main uses the fenced FI domain. Lab uses its progression adapter."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerScriptService.FIRecord",
+    "class": "ModuleScript",
+    "TestLab": "5e33d7a2720d7d0bba1c9c67bb4f7b1d3f604480b5b5b62827a0034e979de6c8",
+    "Main": "eabc4bac1fa35a073b3eb0cf414eb2a9e3a72e0a0483d0151cacc97c8aab1da4",
+    "reason": "Main reads schema 3 and embeds the fenced ledger. Lab reads v1/v2 and keeps its own replay ledger."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerScriptService.FISettings",
+    "class": "ModuleScript",
+    "TestLab": "b17bbcf18e71f725a0f727a1c973677cc411f1585963ba5a29ce030736df9e59",
+    "Main": "4de83cab82bdf71916ba6a4f0c2dc6913717d54e1019b709d7ee3a70f446bc0a",
+    "reason": "Main and Lab have separate account namespace and build configuration."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerScriptService.FIStorage",
+    "class": "ModuleScript",
+    "TestLab": "6c267eef917cca05b4a2e3684201a5eeb41dcea560eb1b57074d8ef93126f5b7",
+    "Main": "6d8d8fbf4c438b1bd9be30ee68d115b58d672e7619d807b364c517b123be9efa",
+    "reason": "Main role adapter owns its fenced store. Lab selects its FI reader/writer storage."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerScriptService.LobbyInventory.InventoryDefinitions",
+    "class": "ModuleScript",
+    "TestLab": "b3ea16a7c6a051cdd6dccf929461c51e2b38a4183b20b6c4b427de67186d2286",
+    "Main": "5a8f4353a0bc80b413e34494414adb5091c1c315da612b236099e29b12bec73e",
+    "reason": "Main inventory namespace differs from the TestLab namespace."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerScriptService.LobbyInventory.InventoryStorage",
+    "class": "ModuleScript",
+    "TestLab": "0442eca519a03a5250d3f148072e52668b6944da454c4a1a8b8ed8c8ac1cf812",
+    "Main": "5dd5d130e6eef0336a701549cd0a2c121f11187701ff32257f7cb9adddf9cfe6",
+    "reason": "Main uses the canonical account domain. Lab selects its dedicated inventory store."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerScriptService.LobbyInventory.PassService",
+    "class": "ModuleScript",
+    "TestLab": "469e628806a73b5ec5e7719989f6ec01a3595ae4bcb080baa4885929263dab3f",
+    "Main": "1c26a269532688036eff1ef8411736dbb17ac43c4b86b67e7936850b07e2342e",
+    "reason": "Main validates active pass recovery against durable run state. Lab checks its active job."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerScriptService.PaidTowerRecord",
+    "class": "ModuleScript",
+    "TestLab": "8a6284014ba3eb34a2a209b62b279b2e440ed5aa907eac519eba487298fe679f",
+    "Main": "29ef0be80ec5f4f80130c596a608a54f9adc96312616499d7bd2b3bb49fe5854",
+    "reason": "Main guards schema-3 purchases behind its ledger. Lab uses its existing account transform."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.LabPolicy",
+    "class": "ModuleScript",
+    "TestLab": "3791d9e9a5c2a5de9d6c7c1e189e025e6d8e3f88b32a75f5cf9cbff187736fd5",
+    "Main": "8be0255e9640d1703a6d97bd501aefaddafb6c9f552a6bf2910bf292ca7aeb05",
+    "reason": "The exact universe and Gameplay IDs distinguish Main admission and Test Lab access."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.TestDirector",
+    "class": "ModuleScript",
+    "TestLab": "0838dc7203ec903a193b8b5a7098b20208aa426eeed09e1f96b510953eeda56e",
+    "Main": "78895f09a62f1208ca76b033ec8fdd0c065f46350a975f838ab85027c8564033",
+    "reason": "Main ordinary simulation adapter has no test mutators. Lab has its scenario director."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.LB4.LB4Contract",
+    "class": "ModuleScript",
+    "TestLab": "b236a6d9683a159c68a16babe6ef5396403111da8512acb76b8201a8ffb4c03b",
+    "Main": "9ba80085e5852b7282517d0203f652c5c2265dc96480df78ced5b7a0718afacc",
+    "reason": "Separate place/universe targets and leases. Main uses the production lease duration."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.OwnerTestGate",
+    "class": "ModuleScript",
+    "TestLab": "f0a3e160e6141c9c17112a9a124373100c6acbdecc6771dcfa31611b24f693bf",
+    "Main": "d120c0d2f1eb9ef37e5480ae6bd30cfb41dd3f456f153b5c97b0882087225207",
+    "reason": "Main exposes frozen inactive storage passthrough. Lab can seal adapters during an owner test."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.OwnerTestPolicy",
+    "class": "ModuleScript",
+    "TestLab": "3a750082a83c3b5cdf335455d95afd53b892026e4e01f359608945dc947a9dd6",
+    "Main": "f545e44afdd34610cefb224164cc98241e0ddf0e9c9bb2d188b76942b68ba237",
+    "reason": "Main disables OwnerTestPolicy at this exact binding. Lab retains the OwnerTestPolicy implementation for its restricted testing route."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.AgentScenario.ScenarioGate",
+    "class": "ModuleScript",
+    "TestLab": "a5765eccf4fce11f58b643213c627dd9773583c31783bbef645187b942c9f17d",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioGate at this exact binding. Lab retains the ScenarioGate implementation for its restricted testing route."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.AgentScenario.ScenarioPolicy",
+    "class": "ModuleScript",
+    "TestLab": "3dbf272d35727277f837a056eb914bad3ea78ea0b3af25974d06914abcc1a855",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioPolicy at this exact binding. Lab retains the ScenarioPolicy implementation for its restricted testing route."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.AgentScenario.ScenarioServer",
+    "class": "ModuleScript",
+    "TestLab": "790fd6a25524c27bd19c13fcba3d32e3b55fadd835b382c869d0f3488e57893d",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioServer at this exact binding. Lab retains the ScenarioServer implementation for its restricted testing route."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.AgentScenario.ScenarioStore",
+    "class": "ModuleScript",
+    "TestLab": "23a9587c129abd7b0dc72f3aa7c2125c0a6b4cb83c7db2f3c131bf205fa0bdd1",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioStore at this exact binding. Lab retains the ScenarioStore implementation for its restricted testing route."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ReplicatedStorage.LobbyFoundation.YarnVendorUI",
+    "class": "ModuleScript",
+    "TestLab": "1e785d610c7f506c44a3692ee8893efddc755e0a700379fcefffc184b3fcd39e",
+    "Main": "02ab14c9e46efcaee6588be52660200c2d7599dfe37a949419c81f21bc2f2e7a",
+    "reason": "Main displays the ordinary vendor storage mode. Lab labels test FI and registers scenario actions."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ReplicatedStorage.ScenarioActions",
+    "class": "ModuleScript",
+    "TestLab": "d44206d35c666e184efcaee3beda52cb6ceeec934950f3a8b16f2ad58bac54b4",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioActions at this exact binding. Lab retains the ScenarioActions implementation for its restricted testing route."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerScriptService.LobbyInventory.InventoryDefinitions",
+    "class": "ModuleScript",
+    "TestLab": "b3ea16a7c6a051cdd6dccf929461c51e2b38a4183b20b6c4b427de67186d2286",
+    "Main": "5a8f4353a0bc80b413e34494414adb5091c1c315da612b236099e29b12bec73e",
+    "reason": "Main inventory namespace differs from the TestLab namespace."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerScriptService.LobbyInventory.InventoryStorage",
+    "class": "ModuleScript",
+    "TestLab": "0442eca519a03a5250d3f148072e52668b6944da454c4a1a8b8ed8c8ac1cf812",
+    "Main": "5dd5d130e6eef0336a701549cd0a2c121f11187701ff32257f7cb9adddf9cfe6",
+    "reason": "Main uses the canonical account domain. Lab selects its dedicated inventory store."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerScriptService.LobbyLifetime.FIRecord",
+    "class": "ModuleScript",
+    "TestLab": "4b2e494a55180a0604aabbd10f0fa36d8b1e9c2a020242b321ff54c17ec4c9a8",
+    "Main": "43ddd99f3440f9edae8ea7e163cc262921cfe7f26b36a5982b89b9e2f4f7c57b",
+    "reason": "Main reads schema 3 and embeds the fenced ledger. Lab reads v1/v2 and keeps its own replay ledger."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerScriptService.LobbyLifetime.FISettings",
+    "class": "ModuleScript",
+    "TestLab": "b17bbcf18e71f725a0f727a1c973677cc411f1585963ba5a29ce030736df9e59",
+    "Main": "4de83cab82bdf71916ba6a4f0c2dc6913717d54e1019b709d7ee3a70f446bc0a",
+    "reason": "Main and Lab have separate account namespace and build configuration."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerScriptService.LobbyLifetime.FIStorage",
+    "class": "ModuleScript",
+    "TestLab": "152a96b160a14757c555c4bcfd56d7cb2f506726fe3ec8dbec71a9086cc7b566",
+    "Main": "2a56a165c20226705b103cb210055e976c815b76e42ca1966b9b411bfac0b441",
+    "reason": "Main role adapter owns its fenced store. Lab selects its FI reader/writer storage."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerScriptService.LobbyLifetime.PaidTowerRecord",
+    "class": "ModuleScript",
+    "TestLab": "8a6284014ba3eb34a2a209b62b279b2e440ed5aa907eac519eba487298fe679f",
+    "Main": "29ef0be80ec5f4f80130c596a608a54f9adc96312616499d7bd2b3bb49fe5854",
+    "reason": "Main guards schema-3 purchases behind its ledger. Lab uses its existing account transform."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerScriptService.LobbyLifetime.YarnVendorStorage",
+    "class": "ModuleScript",
+    "TestLab": "fa30cac6cf42c19e8fbf92622cff438cd9a61f5af8264dc84fd14e016cfedc2b",
+    "Main": "6a08804f89dd00ac46ec84071b63dfa30ff4a89dae1bb4f5f0a47cf1bf35af6b",
+    "reason": "Main acquires the canonical account writer for purchases. Lab uses its FI and paid-tower storage."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerStorage.AgentScenario.ScenarioGate",
+    "class": "ModuleScript",
+    "TestLab": "a00dd3aa087629655c8ada0464d64c3bc8d49a172ecf7d8bc1682f337c294386",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioGate at this exact binding. Lab retains the ScenarioGate implementation for its restricted testing route."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerStorage.AgentScenario.ScenarioPolicy",
+    "class": "ModuleScript",
+    "TestLab": "3dbf272d35727277f837a056eb914bad3ea78ea0b3af25974d06914abcc1a855",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioPolicy at this exact binding. Lab retains the ScenarioPolicy implementation for its restricted testing route."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerStorage.AgentScenario.ScenarioServer",
+    "class": "ModuleScript",
+    "TestLab": "790fd6a25524c27bd19c13fcba3d32e3b55fadd835b382c869d0f3488e57893d",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioServer at this exact binding. Lab retains the ScenarioServer implementation for its restricted testing route."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerStorage.AgentScenario.ScenarioStore",
+    "class": "ModuleScript",
+    "TestLab": "23a9587c129abd7b0dc72f3aa7c2125c0a6b4cb83c7db2f3c131bf205fa0bdd1",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioStore at this exact binding. Lab retains the ScenarioStore implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "StarterPlayer.StarterPlayerScripts.FamilyTDClient",
+    "class": "LocalScript",
+    "TestLab": "0f40a64e8c73634a032b59d99f496405f9e18dce36a2df14ade36b993e45a897",
+    "Main": "8c4aae8fbe156cbda86be0758fd49a9d5348f432f9b2221e4273c70ee66b408a",
+    "reason": "Cancel moves below the shop on each environment’s own verified Gameplay client. The Lab controls and the Main production restrictions retain their previous differences."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "StarterPlayer.StarterPlayerScripts.LB4ReturnUI",
+    "class": "LocalScript",
+    "TestLab": "c855fcfc34aaa737a6f7041b701c2dd7174f6ae6e2ab32a096b535cde3c82d09",
+    "Main": "b4a2dbb9a96809453a0a1aba3765d0e0458e52093b972459b26d61289e88d651",
+    "reason": "Lab registers controller actions for the scenario runner. Main uses ordinary travel controls."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "StarterPlayer.StarterPlayerScripts.OwnerTestUI",
+    "class": "LocalScript",
+    "TestLab": "dcb05e28015ae53afc51285c976b4cd1f31d6072d9834c6709fd7a96a14bb051",
+    "Main": "6c3fd64b4630b94f40cc5540ca629cdafc2ca261f5108e314095f263f192980d",
+    "reason": "Main disables OwnerTestUI at this exact binding. Lab retains the OwnerTestUI implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "StarterPlayer.StarterPlayerScripts.ScenarioClient",
+    "class": "LocalScript",
+    "TestLab": "baa6d8d295a70aa7cc088e8d989e9e259624b3d5bb9c1574a3c43e78395a7e6c",
+    "Main": "69f70dad460a1f699c95ffe99375e3d130218fc13b6a2e336c6cca37906d9c6e",
+    "reason": "Main disables ScenarioClient at this exact binding. Lab retains the ScenarioClient implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "StarterPlayer.StarterPlayerScripts.TestSaves",
+    "class": "LocalScript",
+    "TestLab": "ce0afd94fdc99d2092b7011a8307bf92590514c70873b7daf04ca13f310d035d",
+    "Main": "69f70dad460a1f699c95ffe99375e3d130218fc13b6a2e336c6cca37906d9c6e",
+    "reason": "Main disables TestSaves at this exact binding. Lab retains the TestSaves implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.Match",
+    "class": "ModuleScript",
+    "TestLab": "bf8f87170b1c0a9e8694e903f7e357bf65b8e4ed695da60fb2e1387a9faedce9",
+    "Main": "09b6343daf62fb50b3c6db7233c20dee3939b99108478302e440e7f6fd645571",
+    "reason": "Main gates encounter, wave and reward state on durable checkpoints."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.LabUI",
+    "class": "ModuleScript",
+    "TestLab": "61b43185d82b73701b4ffaca77db61116d95361e4dac8bd41fa9d0b5510b8059",
+    "Main": "3fdf64e3bb7cd395aa64d283d1a8dd563ccc62558fb1b078d206a923409539bc",
+    "reason": "Main renderer compatibility methods are inert. Lab renders authorized controls."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.ChapterUI",
+    "class": "ModuleScript",
+    "TestLab": "26c43e7201220deb58011cdebe03837c24f6f7b6af77196cdf54205829114935",
+    "Main": "73a60b56e24848cc390345f9ee71d138c5d2891bb2769ad0faa6aec49419bba6",
+    "reason": "Main campaign rules and cleanup differ from Lab alpha notes and fixture panels."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.TowerStorageUI",
+    "class": "ModuleScript",
+    "TestLab": "1c22ec0fe6034b2553ff177bb213011f36c3179f2f624f7258fdc328865fa836",
+    "Main": "f6bb8efb44de3b3245cf54e9d33272d2bc06974bcac965d8ef231fef3ebf29a6",
+    "reason": "Lab registers the storage toggle for the scenario driver."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.ChapterTravelUI",
+    "class": "ModuleScript",
+    "TestLab": "d9f2ac74a9f6190fac2b65cdf8c65557ec23497e4a9a799010c06565fc12c0d3",
+    "Main": "1a2b06f10657ccb61082cc0d38179e30fb203f5689fb0b1233919216d21f6bc3",
+    "reason": "Lab keeps its diagnostic chapter placeholder. Main removes the ordinary travel cover."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.ChapterBoss19",
+    "class": "ModuleScript",
+    "TestLab": "92346f0ae3b9d210fddede31738cb7c92ac992453a850a66fad186e9d3e3e4e3",
+    "Main": "a5042b4441aa19504c82ab8f87e985b29aafc37aa3e593cd34b0168535ec3cfe",
+    "reason": "Main checks durable encounter gates before Ginger or Daisy transitions."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.ChapterBossRewards",
+    "class": "ModuleScript",
+    "TestLab": "b98b04b060f1152293749ae1dd125f2130a837dc576a98bf847a7c9eac6dcf0f",
+    "Main": "a52ac4a263d7632c9a47f4712f2826e864100fb733b4b3fb486acd6f5d4a2488",
+    "reason": "Main requires an admitted durable run identity for awards. Lab supports its session fallback."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.EarlyGameplayUI",
+    "class": "ModuleScript",
+    "TestLab": "5e5d7ebd9b7c921d2c982ab0eadddc701540b0b1f0224739f195d7408922f570",
+    "Main": "4b18ae42b4550e59c04166a2ca045c65fa8f7002fde4916a2537a844e3b0d7ba",
+    "reason": "Lab registers test actions against the real early-game controls."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.ScenarioActions",
+    "class": "ModuleScript",
+    "TestLab": "d44206d35c666e184efcaee3beda52cb6ceeec934950f3a8b16f2ad58bac54b4",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioActions at this exact binding. Lab retains the ScenarioActions implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerScriptService.FelineIntuition",
+    "class": "ModuleScript",
+    "TestLab": "3f1dcafbd9be59e31711cb75c9f6e888862ad13ef5faa4eb798d37c56b28106f",
+    "Main": "4913e32a8f2d6c4c5e650970e8f94d28475010670918b4742c8a43fc1c54beaa",
+    "reason": "Main uses the canonical ledger writer with generation fencing. Lab uses its role-specific adapter."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerScriptService.AccountProgression",
+    "class": "ModuleScript",
+    "TestLab": "a8615105ac43a06c1e60f77ca6f2322307ac0dbaa6df25cfefa2a092ec834fba",
+    "Main": "5ca0bda825eaebaa36b2dd952d5f5d074e634f7af149e5047eb9fc473f115451",
+    "reason": "Main checks canonical ownership while Lab also checks pending per-account selections."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerScriptService.AccountProgressionStorage",
+    "class": "ModuleScript",
+    "TestLab": "974015dab321ce720ce7954dda36a604d33334e7073bc4dfd856b82c0c6f93f8",
+    "Main": "59f25393ef2484787c054f4feb768664fadb8cb0a5821c223ecee2fb5805a6cc",
+    "reason": "Main uses the fenced FI domain. Lab uses its progression adapter."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerScriptService.FIRecord",
+    "class": "ModuleScript",
+    "TestLab": "5e33d7a2720d7d0bba1c9c67bb4f7b1d3f604480b5b5b62827a0034e979de6c8",
+    "Main": "eabc4bac1fa35a073b3eb0cf414eb2a9e3a72e0a0483d0151cacc97c8aab1da4",
+    "reason": "Main reads schema 3 and embeds the fenced ledger. Lab reads v1/v2 and keeps its own replay ledger."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerScriptService.FISettings",
+    "class": "ModuleScript",
+    "TestLab": "b17bbcf18e71f725a0f727a1c973677cc411f1585963ba5a29ce030736df9e59",
+    "Main": "4de83cab82bdf71916ba6a4f0c2dc6913717d54e1019b709d7ee3a70f446bc0a",
+    "reason": "Main and Lab have separate account namespace and build configuration."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerScriptService.FIStorage",
+    "class": "ModuleScript",
+    "TestLab": "6c267eef917cca05b4a2e3684201a5eeb41dcea560eb1b57074d8ef93126f5b7",
+    "Main": "6d8d8fbf4c438b1bd9be30ee68d115b58d672e7619d807b364c517b123be9efa",
+    "reason": "Main role adapter owns its fenced store. Lab selects its FI reader/writer storage."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerScriptService.LobbyInventory.InventoryDefinitions",
+    "class": "ModuleScript",
+    "TestLab": "b3ea16a7c6a051cdd6dccf929461c51e2b38a4183b20b6c4b427de67186d2286",
+    "Main": "5a8f4353a0bc80b413e34494414adb5091c1c315da612b236099e29b12bec73e",
+    "reason": "Main inventory namespace differs from the TestLab namespace."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerScriptService.LobbyInventory.InventoryStorage",
+    "class": "ModuleScript",
+    "TestLab": "0442eca519a03a5250d3f148072e52668b6944da454c4a1a8b8ed8c8ac1cf812",
+    "Main": "5dd5d130e6eef0336a701549cd0a2c121f11187701ff32257f7cb9adddf9cfe6",
+    "reason": "Main uses the canonical account domain. Lab selects its dedicated inventory store."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerScriptService.LobbyInventory.PassService",
+    "class": "ModuleScript",
+    "TestLab": "469e628806a73b5ec5e7719989f6ec01a3595ae4bcb080baa4885929263dab3f",
+    "Main": "1c26a269532688036eff1ef8411736dbb17ac43c4b86b67e7936850b07e2342e",
+    "reason": "Main validates active pass recovery against durable run state. Lab checks its active job."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerScriptService.LobbyInventory.PassStart",
+    "class": "ModuleScript",
+    "TestLab": "5cc2c046dc5c30099c4b77964a520452d3bad49ac90ec28ca40b33842f88bfc8",
+    "Main": "0907e7cf39bc6f131bd28a6cbd4db0e18f1512f818cb059813e7ca5259122367",
+    "reason": "Main checks account readiness before sponsored start and tracks the admitted session."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerScriptService.PaidTowerRecord",
+    "class": "ModuleScript",
+    "TestLab": "8a6284014ba3eb34a2a209b62b279b2e440ed5aa907eac519eba487298fe679f",
+    "Main": "29ef0be80ec5f4f80130c596a608a54f9adc96312616499d7bd2b3bb49fe5854",
+    "reason": "Main guards schema-3 purchases behind its ledger. Lab uses its existing account transform."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.LabPolicy",
+    "class": "ModuleScript",
+    "TestLab": "3791d9e9a5c2a5de9d6c7c1e189e025e6d8e3f88b32a75f5cf9cbff187736fd5",
+    "Main": "8be0255e9640d1703a6d97bd501aefaddafb6c9f552a6bf2910bf292ca7aeb05",
+    "reason": "The exact universe and Gameplay IDs distinguish Main admission and Test Lab access."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.TestDirector",
+    "class": "ModuleScript",
+    "TestLab": "0838dc7203ec903a193b8b5a7098b20208aa426eeed09e1f96b510953eeda56e",
+    "Main": "78895f09a62f1208ca76b033ec8fdd0c065f46350a975f838ab85027c8564033",
+    "reason": "Main ordinary simulation adapter has no test mutators. Lab has its scenario director."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.LB4.LB4Contract",
+    "class": "ModuleScript",
+    "TestLab": "b236a6d9683a159c68a16babe6ef5396403111da8512acb76b8201a8ffb4c03b",
+    "Main": "9ba80085e5852b7282517d0203f652c5c2265dc96480df78ced5b7a0718afacc",
+    "reason": "Separate place/universe targets and leases. Main uses the production lease duration."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.LB4.LB4Run",
+    "class": "ModuleScript",
+    "TestLab": "e7ff2b3973e7633cf5942bfb3f97c5dbdd30c38e1a68e3a14fc05a1a36aeab56",
+    "Main": "c0f625d50ab71630ca1c3d9a5a5d5134169951ac37119981713630c200c162d9",
+    "reason": "Main tracks generation, admission and durable run states. Lab uses its run ticket contract."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.LB4.LB4Routing",
+    "class": "ModuleScript",
+    "TestLab": "be834e7a5c083d82efc8eeb0208e691dd57c40bef9ae593ff6b04d25192b259c",
+    "Main": "006243bf22f30ad8928cca000ca8f5a5b1ee875ac0486378f7a81515273678c5",
+    "reason": "Main publishes durable member state. Lab uses test-context routing where applicable."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.LB4.LB4Session",
+    "class": "ModuleScript",
+    "TestLab": "906373ea4995df4726e5989d351b2c9716ad02150f717654034df004547e424c",
+    "Main": "23ea920ca7473affd60cde556ab21aa575fb6c46ed35063acf3e6743d9e09d30",
+    "reason": "Main coordinates admission and save checkpoints. Lab supports the test save/session path."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.OwnerTestEncounter",
+    "class": "ModuleScript",
+    "TestLab": "3d9d75fab24570c60c6f070171060d24a5a3af4d07bcc034e0431bb6162faac1",
+    "Main": "f545e44afdd34610cefb224164cc98241e0ddf0e9c9bb2d188b76942b68ba237",
+    "reason": "Main disables OwnerTestEncounter at this exact binding. Lab retains the OwnerTestEncounter implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.OwnerTestGate",
+    "class": "ModuleScript",
+    "TestLab": "f0a3e160e6141c9c17112a9a124373100c6acbdecc6771dcfa31611b24f693bf",
+    "Main": "d120c0d2f1eb9ef37e5480ae6bd30cfb41dd3f456f153b5c97b0882087225207",
+    "reason": "Main exposes frozen inactive storage passthrough. Lab can seal adapters during an owner test."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.OwnerTestPolicy",
+    "class": "ModuleScript",
+    "TestLab": "3a750082a83c3b5cdf335455d95afd53b892026e4e01f359608945dc947a9dd6",
+    "Main": "f545e44afdd34610cefb224164cc98241e0ddf0e9c9bb2d188b76942b68ba237",
+    "reason": "Main disables OwnerTestPolicy at this exact binding. Lab retains the OwnerTestPolicy implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.OwnerTestSession",
+    "class": "ModuleScript",
+    "TestLab": "bcd4b66b1dee07bd478369ad263e60538c877d64e320cd8be5379cabd2505469",
+    "Main": "f545e44afdd34610cefb224164cc98241e0ddf0e9c9bb2d188b76942b68ba237",
+    "reason": "Main disables OwnerTestSession at this exact binding. Lab retains the OwnerTestSession implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.AgentScenario.ScenarioGate",
+    "class": "ModuleScript",
+    "TestLab": "a5765eccf4fce11f58b643213c627dd9773583c31783bbef645187b942c9f17d",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioGate at this exact binding. Lab retains the ScenarioGate implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.AgentScenario.ScenarioPolicy",
+    "class": "ModuleScript",
+    "TestLab": "3dbf272d35727277f837a056eb914bad3ea78ea0b3af25974d06914abcc1a855",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioPolicy at this exact binding. Lab retains the ScenarioPolicy implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.AgentScenario.ScenarioServer",
+    "class": "ModuleScript",
+    "TestLab": "790fd6a25524c27bd19c13fcba3d32e3b55fadd835b382c869d0f3488e57893d",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioServer at this exact binding. Lab retains the ScenarioServer implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.AgentScenario.ScenarioStore",
+    "class": "ModuleScript",
+    "TestLab": "23a9587c129abd7b0dc72f3aa7c2125c0a6b4cb83c7db2f3c131bf205fa0bdd1",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioStore at this exact binding. Lab retains the ScenarioStore implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.LB4.CleanContext",
+    "class": "ModuleScript",
+    "TestLab": "36433abd1563e14a28086c8372a0bdb8e4ecaef6cf2c1e8d0e9515e99265242c",
+    "Main": "4ce644c086162f5f89de2498f53d562aca863acf1ac085044cd1a8b2ebd69604",
+    "reason": "Main production compatibility adapter. Lab owns the Regular, Retained and Fresh routing and pin checks."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerStorage.LB4.SlotLedger",
+    "class": "ModuleScript",
+    "TestLab": "6157460505a70695493c43b157c62dc9689032d35e36714c298058af6e848e69",
+    "Main": "f9e4149020c803c3552c17be5c66f5f5edb4f54f2df4ec1f010fdf0cc4a2ee1e",
+    "reason": "Main Lobby has an inert stub and Gameplay owns durable run checkpoints. Lab owns the test slot ticket and writer leases."
+  },
+  {
+    "build": "recovery",
+    "role": "Gameplay",
+    "path": "ServerScriptService.FamilyTDServer",
+    "class": "Script",
+    "TestLab": "ba8c78947d6c5ba449e91024d2bfe7df80c3ae6a36267ae6e8c46915af4c0665",
+    "Main": "d21154b0ab97d6ff6ea867b83e2def6d594e1a198c8282ee5846e7f853566b48",
+    "reason": "Main binds production account admission and durable checkpoints. Lab binds owner-test controls and its separate save adapters."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "StarterPlayer.StarterPlayerScripts.ScenarioClient",
+    "class": "LocalScript",
+    "TestLab": "8c74d9133f017d1b6a1b693593b0623a3c981997eeea7c70b9dab5a5fda48bf5",
+    "Main": "69f70dad460a1f699c95ffe99375e3d130218fc13b6a2e336c6cca37906d9c6e",
+    "reason": "Main disables ScenarioClient at this exact binding. Lab retains the ScenarioClient implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "StarterPlayer.StarterPlayerScripts.TestSaves",
+    "class": "LocalScript",
+    "TestLab": "ce0afd94fdc99d2092b7011a8307bf92590514c70873b7daf04ca13f310d035d",
+    "Main": "69f70dad460a1f699c95ffe99375e3d130218fc13b6a2e336c6cca37906d9c6e",
+    "reason": "Main disables TestSaves at this exact binding. Lab retains the TestSaves implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ReplicatedStorage.LobbyFoundation.CouchPreview",
+    "class": "ModuleScript",
+    "TestLab": "689f61ec58c337fc11dd650f0fa3d8bb4cab7582ed7d47fd19ff4d53242dc20f",
+    "Main": "193a151d0f2031282ada1eee211e5ebd41818b7bd4d407f92f1e0abb339f6e3f",
+    "reason": "Lab registers PartyRequest with its client scenario registry."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ReplicatedStorage.LobbyFoundation.InteractionRouter",
+    "class": "ModuleScript",
+    "TestLab": "626b461a25ce5446120e8d3ca62a9bedd3ae034544ee12c7ba355697d1e074d0",
+    "Main": "b246630a63fc19771e27eb83815af538cb4b05d5c5061453731000829955a14d",
+    "reason": "Lab registers the lobby anchor resolver for scenarios."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ReplicatedStorage.LobbyFoundation.StationPanels",
+    "class": "ModuleScript",
+    "TestLab": "29e060f507a2528b1f89e8584aa61837b8c0214fb244827b7c69c7bdde721e5f",
+    "Main": "1eea900b2dbd51f9c82a655456d9a71cd4e91ae2f7352d0a3063cc83a6faa878",
+    "reason": "Main displays saved/memory inventory. Lab displays its test save boundary."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ReplicatedStorage.LobbyFoundation.YarnVendorUI",
+    "class": "ModuleScript",
+    "TestLab": "1e785d610c7f506c44a3692ee8893efddc755e0a700379fcefffc184b3fcd39e",
+    "Main": "02ab14c9e46efcaee6588be52660200c2d7599dfe37a949419c81f21bc2f2e7a",
+    "reason": "Main displays the ordinary vendor storage mode. Lab labels test FI and registers scenario actions."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ReplicatedStorage.ScenarioActions",
+    "class": "ModuleScript",
+    "TestLab": "d44206d35c666e184efcaee3beda52cb6ceeec934950f3a8b16f2ad58bac54b4",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioActions at this exact binding. Lab retains the ScenarioActions implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerScriptService.LobbyInventory.InventoryDefinitions",
+    "class": "ModuleScript",
+    "TestLab": "b3ea16a7c6a051cdd6dccf929461c51e2b38a4183b20b6c4b427de67186d2286",
+    "Main": "5a8f4353a0bc80b413e34494414adb5091c1c315da612b236099e29b12bec73e",
+    "reason": "Main inventory namespace differs from the TestLab namespace."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerScriptService.LobbyInventory.InventoryStorage",
+    "class": "ModuleScript",
+    "TestLab": "0442eca519a03a5250d3f148072e52668b6944da454c4a1a8b8ed8c8ac1cf812",
+    "Main": "5dd5d130e6eef0336a701549cd0a2c121f11187701ff32257f7cb9adddf9cfe6",
+    "reason": "Main uses the canonical account domain. Lab selects its dedicated inventory store."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerScriptService.LobbyLifetime.FIRecord",
+    "class": "ModuleScript",
+    "TestLab": "4b2e494a55180a0604aabbd10f0fa36d8b1e9c2a020242b321ff54c17ec4c9a8",
+    "Main": "43ddd99f3440f9edae8ea7e163cc262921cfe7f26b36a5982b89b9e2f4f7c57b",
+    "reason": "Main reads schema 3 and embeds the fenced ledger. Lab reads v1/v2 and keeps its own replay ledger."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerScriptService.LobbyLifetime.FISettings",
+    "class": "ModuleScript",
+    "TestLab": "b17bbcf18e71f725a0f727a1c973677cc411f1585963ba5a29ce030736df9e59",
+    "Main": "4de83cab82bdf71916ba6a4f0c2dc6913717d54e1019b709d7ee3a70f446bc0a",
+    "reason": "Main and Lab have separate account namespace and build configuration."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerScriptService.LobbyLifetime.FIStorage",
+    "class": "ModuleScript",
+    "TestLab": "152a96b160a14757c555c4bcfd56d7cb2f506726fe3ec8dbec71a9086cc7b566",
+    "Main": "2a56a165c20226705b103cb210055e976c815b76e42ca1966b9b411bfac0b441",
+    "reason": "Main role adapter owns its fenced store. Lab selects its FI reader/writer storage."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerScriptService.LobbyLifetime.PaidTowerRecord",
+    "class": "ModuleScript",
+    "TestLab": "8a6284014ba3eb34a2a209b62b279b2e440ed5aa907eac519eba487298fe679f",
+    "Main": "29ef0be80ec5f4f80130c596a608a54f9adc96312616499d7bd2b3bb49fe5854",
+    "reason": "Main guards schema-3 purchases behind its ledger. Lab uses its existing account transform."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerScriptService.LobbyLifetime.YarnVendorStorage",
+    "class": "ModuleScript",
+    "TestLab": "fa30cac6cf42c19e8fbf92622cff438cd9a61f5af8264dc84fd14e016cfedc2b",
+    "Main": "6a08804f89dd00ac46ec84071b63dfa30ff4a89dae1bb4f5f0a47cf1bf35af6b",
+    "reason": "Main acquires the canonical account writer for purchases. Lab uses its FI and paid-tower storage."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerStorage.LB4.LB4Contract",
+    "class": "ModuleScript",
+    "TestLab": "b236a6d9683a159c68a16babe6ef5396403111da8512acb76b8201a8ffb4c03b",
+    "Main": "9ba80085e5852b7282517d0203f652c5c2265dc96480df78ced5b7a0718afacc",
+    "reason": "Separate place/universe targets and leases. Main uses the production lease duration."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerStorage.LB4.LB4Run",
+    "class": "ModuleScript",
+    "TestLab": "e7ff2b3973e7633cf5942bfb3f97c5dbdd30c38e1a68e3a14fc05a1a36aeab56",
+    "Main": "c0f625d50ab71630ca1c3d9a5a5d5134169951ac37119981713630c200c162d9",
+    "reason": "Main tracks generation, admission and durable run states. Lab uses its run ticket contract."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerStorage.LB4.LB4Routing",
+    "class": "ModuleScript",
+    "TestLab": "be834e7a5c083d82efc8eeb0208e691dd57c40bef9ae593ff6b04d25192b259c",
+    "Main": "006243bf22f30ad8928cca000ca8f5a5b1ee875ac0486378f7a81515273678c5",
+    "reason": "Main publishes durable member state. Lab uses test-context routing where applicable."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerStorage.LB4.CleanContext",
+    "class": "ModuleScript",
+    "TestLab": "4047593086402ad3f28c78e6bdab9f1106090819c205b03e2cf54a77b7733cee",
+    "Main": "4ce644c086162f5f89de2498f53d562aca863acf1ac085044cd1a8b2ebd69604",
+    "reason": "Main production compatibility adapter. Lab owns the Regular, Retained and Fresh routing and pin checks."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerStorage.LB4.SlotLedger",
+    "class": "ModuleScript",
+    "TestLab": "1860e5f0231f041b8ea0dac7c27da38a3ea18d840fe5a76cedc284d38fb4627b",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main Lobby has an inert stub and Gameplay owns durable run checkpoints. Lab owns the test slot ticket and writer leases."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerStorage.AgentScenario.ScenarioGate",
+    "class": "ModuleScript",
+    "TestLab": "a00dd3aa087629655c8ada0464d64c3bc8d49a172ecf7d8bc1682f337c294386",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioGate at this exact binding. Lab retains the ScenarioGate implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerStorage.AgentScenario.ScenarioPolicy",
+    "class": "ModuleScript",
+    "TestLab": "3dbf272d35727277f837a056eb914bad3ea78ea0b3af25974d06914abcc1a855",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioPolicy at this exact binding. Lab retains the ScenarioPolicy implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerStorage.AgentScenario.ScenarioServer",
+    "class": "ModuleScript",
+    "TestLab": "790fd6a25524c27bd19c13fcba3d32e3b55fadd835b382c869d0f3488e57893d",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioServer at this exact binding. Lab retains the ScenarioServer implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerStorage.AgentScenario.ScenarioStore",
+    "class": "ModuleScript",
+    "TestLab": "23a9587c129abd7b0dc72f3aa7c2125c0a6b4cb83c7db2f3c131bf205fa0bdd1",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "reason": "Main disables ScenarioStore at this exact binding. Lab retains the ScenarioStore implementation for its restricted testing route."
+  },
+  {
+    "build": "recovery",
+    "role": "Lobby",
+    "path": "ServerScriptService.LB4Lobby",
+    "class": "Script",
+    "TestLab": "210826738346da4a2aef6898249b8bffcb511f9a1673e3d39bce5e9081a72943",
+    "Main": "57142da284aa69379e7894b596e43ff06f8a1f17a16c60a70d041f71da41d244",
+    "reason": "Lab starts its server-side scenario inspection of parties. Main uses production admission."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "StarterPlayer.StarterPlayerScripts.ScenarioClient",
+    "class": "LocalScript",
+    "Main": "69f70dad460a1f699c95ffe99375e3d130218fc13b6a2e336c6cca37906d9c6e",
+    "TestLab": "d4ac883c7de736cc6355ff55ecff1b88c828f474a193647b467bf8e271f4d98c",
+    "reason": "Keep production adapter or test stub for ScenarioClient. Preserve production destinations, durable data and established controls."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerStorage.LB4.LB4Contract",
+    "class": "ModuleScript",
+    "Main": "3568298d4c7ee4fad4f1a1a9c24768050fb0d38932a540e719e5b5ab3bdaa11f",
+    "TestLab": "517a21120c3bdc320f7b4d8a452a476b68c2f85e142854ee99a4f5a6dc4554bf",
+    "reason": "Merged production differences for LB4Contract. Preserve production destinations, durable data and established controls."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerStorage.LB4.LB4Run",
+    "class": "ModuleScript",
+    "Main": "9d1d5bb6a48e78d916fbd9e72e56f8d14ca64ccff12b7264edaf132d2881d760",
+    "TestLab": "bda46507cfb3312565116aa574b28f4b957360ab8034fc579f87619677501fa6",
+    "reason": "Reviewed production resolution for LB4Run. Preserve production destinations, durable data and established controls."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerStorage.LB4.LB4Routing",
+    "class": "ModuleScript",
+    "Main": "c8a97e008584d8a1ab1848fa407571e0b460130abeafdea442039085821dcb15",
+    "TestLab": "cba067137e6c43811e00d6574fd13827f5a89cbfde30e52c002c7723e093b3db",
+    "reason": "Reviewed production resolution for LB4Routing. Preserve production destinations, durable data and established controls."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerStorage.LB4.SlotLedger",
+    "class": "ModuleScript",
+    "Main": "9a490662bf189dff78e8e55763706f2559619345c76b9824ae34cc44d134885a",
+    "TestLab": "44eb95957860086eb1164421967b3fdfef166e7766f74f2b1b130a6c9681cd43",
+    "reason": "Keep production adapter or test stub for SlotLedger. Preserve production destinations, durable data and established controls."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "StarterPlayer.StarterPlayerScripts.LB4ReturnUI",
+    "class": "LocalScript",
+    "Main": "26c75ce5043d2ca05401fcccc50359f44726a179ed0324bc3c06063672cc7bbb",
+    "TestLab": "f49a97b7137c1f601af2cdfe550a2ed9c15c9d53a550ac6d8c2304b90dc806a9",
+    "reason": "Merged production differences for LB4ReturnUI. Preserve production destinations, durable data and established controls."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ReplicatedStorage.FamilyTD.EarlyGameplayUI",
+    "class": "ModuleScript",
+    "Main": "5b609d3beec207be776772c7c71d8cb24764d812ffd77eafad8e07aca08ba8d9",
+    "TestLab": "421d23138c76938fb861bd67f284d99a48de0b505d74ac3a5054ea555920bce3",
+    "reason": "Merged production differences for EarlyGameplayUI. Preserve production destinations, durable data and established controls."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerScriptService.LobbyInventory.PassStart",
+    "class": "ModuleScript",
+    "Main": "626a1902ae4eb7fc68c9bf2d800da8b3e7140a2a5279df040a516505d23fdee0",
+    "TestLab": "71fdae9efad79070ad07b282c6131201493a84d6869b711096ae6bf989016ad9",
+    "reason": "Reviewed production resolution for PassStart. Preserve production destinations, durable data and established controls."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.LB4.LB4Run",
+    "class": "ModuleScript",
+    "Main": "4c03cb64fc97d1bf12cefbe1105cce5729e75d82dc298310b945218b66f7168c",
+    "TestLab": "bda46507cfb3312565116aa574b28f4b957360ab8034fc579f87619677501fa6",
+    "reason": "Reviewed production resolution for LB4Run. Preserve production destinations, durable data and established controls."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.LB4.LB4Routing",
+    "class": "ModuleScript",
+    "Main": "213468107842f798e220db362f32c1a4adbbad2eaa9f29ced5ef0b1919708f7e",
+    "TestLab": "e2dfb2a0602112d82336ff7d38ff61c65baccbbcb3df433d7ab88983e795352a",
+    "reason": "Reviewed production resolution for LB4Routing. Preserve production destinations, durable data and established controls."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.LB4.LB4Session",
+    "class": "ModuleScript",
+    "Main": "486032f2533c0f40ca4c6277557cba8a078806924430885dc91ad3c8bf54b18b",
+    "TestLab": "0f6e0a939fbc610a7a36dde1bd6822068602f0d0e3b629d8b2dfd613b2b4d267",
+    "reason": "Merged production differences for LB4Session. Preserve production destinations, durable data and established controls."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.LB4.CleanContext",
+    "class": "ModuleScript",
+    "Main": "4ce644c086162f5f89de2498f53d562aca863acf1ac085044cd1a8b2ebd69604",
+    "TestLab": "92df77fba5d482bb9fa8355b33fbd86011444b59731b9253beeabd43a46cc30a",
+    "reason": "Keep production adapter or test stub for CleanContext. Preserve production destinations, durable data and established controls."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.LB4.SlotLedger",
+    "class": "ModuleScript",
+    "Main": "f9e4149020c803c3552c17be5c66f5f5edb4f54f2df4ec1f010fdf0cc4a2ee1e",
+    "TestLab": "37e73edd26e828731149b650f26b89d1e4aad741cc4e32bee25c05ade01ae24e",
+    "reason": "Keep production adapter or test stub for SlotLedger. Preserve production destinations, durable data and established controls."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ReplicatedStorage.LobbyFoundation.CouchPreview",
+    "class": "ModuleScript",
+    "Main": "97eed3f38be160870dd08fc54502be80c72dd8719960a6648a1fadd3d5cba7e3",
+    "TestLab": "d9c6a95b62f1a8ce4d8a016a0560cd9b90c5a8f2ca9adf2ee19f85d74dda94a0",
+    "reason": "Separate optional reads from actions, reconcile timed-out intents and render only confirmed retry choices."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ReplicatedStorage.LobbyFoundation.StationPanels",
+    "class": "ModuleScript",
+    "Main": "1a653c7488fee56f13383b673b9f43408810518c1aeec9fb81c2a711f410e4e9",
+    "TestLab": "c4b3c316465e7b2f318c5c7f83b5c33e09d2d3fd9bb38b3765964be7015b7c60",
+    "reason": "Fence pending couch travel on Back, Close and station changes."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerScriptService.LB4Lobby",
+    "class": "Script",
+    "Main": "c4eddb4ad7f9ff8c82346c1fa9cae2827893f36ba319ae110ced14f5e3836eaa",
+    "TestLab": "58cf1e65990b444cb637bdcc64912266a756fc64ae738f5e601d19f2118cec9c",
+    "reason": "Keep optional reads out of the party action lock and reconcile against the exact accepted command and party."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerStorage.LB4.LB4Launch",
+    "class": "ModuleScript",
+    "Main": "7856e6fd6052f90f4cc260bbb9692ed264ed8d4e57982cd4e9ae790bdd336767",
+    "TestLab": "2d698db7e66147cc4d79b01254cffea66ceb7e842be9711ad974cd0637b0c839",
+    "reason": "Distinguish dispatched transfers from failed attempts and cancellation before dispatch."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ServerStorage.LB4.CleanContext",
+    "class": "ModuleScript",
+    "Main": "4ce644c086162f5f89de2498f53d562aca863acf1ac085044cd1a8b2ebd69604",
+    "TestLab": "696cfe3fdb5ac4da04284d2a691a6a54d1971775df23a9ee8fe98abec53e7c6b",
+    "reason": "Guard initial chooser dismissal against isolated or invalid arrivals."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "StarterPlayer.StarterPlayerScripts.TestSaves",
+    "class": "LocalScript",
+    "Main": "69f70dad460a1f699c95ffe99375e3d130218fc13b6a2e336c6cca37906d9c6e",
+    "TestLab": "2f2a7a4b5dd77e0162b59ac29a61fafd0776ef2dde80efb7d658df80d5f6c134",
+    "reason": "Use the ordinary server-confirmed regular selection on initial dismissal."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.OwnerTestSession",
+    "class": "ModuleScript",
+    "Main": "f545e44afdd34610cefb224164cc98241e0ddf0e9c9bb2d188b76942b68ba237",
+    "TestLab": "53f5267d78a4fbdd37bc73d7233c7a8e68078b8bb7a33f75f148ac6280493ff9",
+    "reason": "Validate selected numbers against the authored House Cat limit."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerStorage.OwnerTestEncounter",
+    "class": "ModuleScript",
+    "Main": "f545e44afdd34610cefb224164cc98241e0ddf0e9c9bb2d188b76942b68ba237",
+    "TestLab": "281e2a322a063f0eb687bbaa1855f9848013a82db3c892cc31559b33a7ba6c14",
+    "reason": "Prepare the selected chapter, access, layout and authored start in the isolated test run."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "ServerScriptService.FamilyTDServer",
+    "class": "Script",
+    "Main": "11092b6b093aac63e84339bd591024899eabe45ac99139398b953f7c5ef0fab7",
+    "TestLab": "a40295b37a4c90886326f51b44717c2d1450bac5f0349ea4054f43a6a5d3f814",
+    "reason": "Separate paused avatar physics from encounter time and admit the applicable chapter actions through the sealed owner session."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "StarterPlayer.StarterPlayerScripts.FamilyTDClient",
+    "class": "LocalScript",
+    "Main": "0859b9448318a3a54c85fe43e57cecb5cc8872fd5db93b56fa010264874cdd3f",
+    "TestLab": "8ab5d197c7c75e59c4e9697d8b8df8a1569ffcc77c6d2819dc99ef4c183a239c",
+    "reason": "Open the selected chapter on the owner avatar map."
+  },
+  {
+    "build": "published",
+    "role": "Gameplay",
+    "path": "StarterPlayer.StarterPlayerScripts.OwnerTestUI",
+    "class": "LocalScript",
+    "Main": "6c3fd64b4630b94f40cc5540ca629cdafc2ca261f5108e314095f263f192980d",
+    "TestLab": "775f32cd50f313c583d072beaf47c589b075130cb7c18b0f792b381f92f38d44",
+    "reason": "Display the playable range and release number-entry focus when loading."
+  },
+  {
+    "build": "published",
+    "role": "Lobby",
+    "path": "ReplicatedStorage.LobbyFoundation.InteractionRouter",
+    "class": "ModuleScript",
+    "Main": "fc3e54fd1ec85c70b96c4158c3c9f21cb20f944231f679ec4fc4a758e68c9a4b",
+    "TestLab": "0f4bf38aa607c99773619043df664831c47ebc6272038990714530398feb3948",
+    "reason": "The published Lab-only ScenarioActions require and five existing fixture registrations are retained. The paw behavior is identical."
+  }
+]

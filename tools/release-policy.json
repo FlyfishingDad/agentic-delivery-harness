@@ -1,0 +1,149 @@
+{
+  "release": "LB87",
+  "asOf": "2026-12-10",
+  "reviewSha256": "5458b204503db8ad85dcb26cb69334219381439bf5821edfb679ad7df6968542",
+  "places": [
+    {
+      "build": "published",
+      "environment": "Main",
+      "role": "Lobby",
+      "placeId": 113170636185568,
+      "publishedVersion": 116,
+      "native": "published/Main/Lobby/place.rbxl",
+      "sha256": "8aaad8ce9e2d93181bc3c55b84b7c4aee78a235dc2df0205d51f0af1dab5afb6",
+      "scripts": 50,
+      "manifestSha256": "69234387c784fa464714f325201823f5ca538b438e078ef76da9840d6f8d468a",
+      "bindingDigest": "8e9e2837eea16e542e604533d58fe96f68ee8a6a2ae67455ae9f34e7955b47cf"
+    },
+    {
+      "build": "published",
+      "environment": "Main",
+      "role": "Gameplay",
+      "placeId": 89393109527326,
+      "publishedVersion": 38,
+      "native": "published/Main/Gameplay/place.rbxl",
+      "sha256": "ea420c62dc9b295b2b180f30860f58933533282be60a6782ad25821543c4f6ec",
+      "scripts": 122,
+      "manifestSha256": "90f5ee9ec10351024558d35118dc8e9e424e82dbb7868aa280b284d2b9dd3067",
+      "bindingDigest": "221dd3cbf8ffcda863ab7236e90a33b003d1f836107140ba3cb46af80caaa3f0"
+    },
+    {
+      "build": "published",
+      "environment": "TestLab",
+      "role": "Lobby",
+      "placeId": 134744620864604,
+      "publishedVersion": 278,
+      "native": "published/TestLab/Lobby/place.rbxl",
+      "sha256": "b2dee5e56dbc0fabe9dbea7623840a65c6eae9d8fa34578ac0a8175d207084a2",
+      "scripts": 50,
+      "manifestSha256": "7e63ec688547955eec7c46ec0e478644d6fb632e5bd0ba9c82a0846f50136df2",
+      "bindingDigest": "811225916f582685ea1d039a96324852fe1136032e63ae8c3ca42244fd8fbc57"
+    },
+    {
+      "build": "published",
+      "environment": "TestLab",
+      "role": "Gameplay",
+      "placeId": 120037170388857,
+      "publishedVersion": 126,
+      "native": "published/TestLab/Gameplay/place.rbxl",
+      "sha256": "ae7d9a565479e7b96473656ec470e8e8807b257eebf437ce399ec2d21f5febff",
+      "scripts": 122,
+      "manifestSha256": "8a1df73fc9be008bc56e2a4c80670c13f0da5a811661810e6b7789fcf46caef9",
+      "bindingDigest": "ea280db17178eab43932c899a1677a4c211b2499344d815179307a2b3be72014"
+    },
+    {
+      "build": "recovery",
+      "environment": "Main",
+      "role": "Lobby",
+      "placeId": 113170636185568,
+      "publishedVersion": 66,
+      "native": "recovery/Main/Lobby/place.rbxl",
+      "sha256": "601e259495a62216320c63b37010f5cd924bc52b98b1f81c1e1916a419b9a972",
+      "scripts": 50,
+      "manifestSha256": "913f3777f731a54c6299c1bdaa6a24f593d5e037ce38930695c617c76473af91",
+      "bindingDigest": "3777d97ee6c276fc4c16c8705f569ce67bbdbdc831d049d71a390e32597be231"
+    },
+    {
+      "build": "recovery",
+      "environment": "Main",
+      "role": "Gameplay",
+      "placeId": 89393109527326,
+      "publishedVersion": 26,
+      "native": "recovery/Main/Gameplay/place.rbxl",
+      "sha256": "b465d27ebbcfd0ecf6ff13c10d49a0788d022c075a74210ef9ff0718847abb66",
+      "scripts": 122,
+      "manifestSha256": "c9f869f213a80a32089c3f1c4dad9e3a6fcf4bd1646a53f43708d4cb3d8834d7",
+      "bindingDigest": "cc64b76498632545bdf31bded3b4a03f1816fbcd73d344c949aa6cff3704278d"
+    },
+    {
+      "build": "recovery",
+      "environment": "TestLab",
+      "role": "Lobby",
+      "placeId": 134744620864604,
+      "publishedVersion": 215,
+      "native": "recovery/TestLab/Lobby/place.rbxl",
+      "sha256": "03952bf9ef4ca06070e8bbd00b527d4cd57ecf40bf799206b37b9b51bf95f32a",
+      "scripts": 50,
+      "manifestSha256": "3086eb7a4ef214c738787ffe82853046d6c94fa22b5bb654d74a11b6153c8906",
+      "bindingDigest": "fd23031dc9793040712e5d8af51cbb33af2db1db6a1b5c8cd408433a4d7802ac"
+    },
+    {
+      "build": "recovery",
+      "environment": "TestLab",
+      "role": "Gameplay",
+      "placeId": 120037170388857,
+      "publishedVersion": 111,
+      "native": "recovery/TestLab/Gameplay/place.rbxl",
+      "sha256": "039bf138e950bf2bb9889ab32be4ec48e3d82985d7234fc3f70942bcb945c891",
+      "scripts": 122,
+      "manifestSha256": "977eb4dc5705a9fc3d5e1641b081716b0e53ead21a814baf067226aece243c0e",
+      "bindingDigest": "407d4056eda344c3ba349a179a636db1899a721a9ae390b3816036fc173665af"
+    }
+  ],
+  "planning": {
+    "planning/Backlog-Priorities-and-Item-Ideas-2026-11-20.md": "445882f714307898c3d56f2c2ca40ac2f77f72aac9e0064fd62eeb3039b6cc09",
+    "planning/Designs/House-Cat-Gift-and-Toms-Daily-Rewards.md": "3b54a177c57b1f52d137b9df56ce9700a29231f45806ac350c7991b98c2232e4",
+    "planning/Designs/House-Cat-Otis-Encounter-Design-2026-11-16.md": "d70f3495d33718a2bfd2c65acbdad01471a473eb49b1002c9609417e871806cd",
+    "planning/Designs/House-Cat-Otis-Encounter-Design.md": "ffde18911cc1aa33fcaf41a91825cca2c0c469485279525dfdd54378361c79bd",
+    "planning/Designs/House-Cat-Tower-Roster-2026-11-11.md": "5553b27ad08ae12beadb4b54085ae4fac9aa1ee70921ff720204e139444c79e4",
+    "planning/Designs/House-Cat-Tower-Roster-2026-11-12.md": "7b1c0c562d0b0dabf06dae54a8e00ce61b0a8b6c310e4181ff76be33c436f14e",
+    "planning/Designs/House-Cat-Waves-17-24-Spawn-and-Creature-Reference-2026-11-14.md": "82d51b01f140469a67f1da4acce8a2aa705b8026926aef2bc92fb2e991d751f4",
+    "planning/Designs/Otis-Coat-Color-Options-2026-11-17.md": "3834e2e5f02384dd55d877d4e1eb830d53beb5334ee6637502077072ada0f690",
+    "planning/Designs/Otis-Hunt-Healing-Scenarios-2026-11-16.md": "90ce1d24bc62be7d8931712f884c0251f3f346dc8dd8a2aff8bb00c1148952c8",
+    "planning/Designs/Porcupine-versus-Hedgehog-Balance-2026-11-14.md": "8ad3efb3e6f111ed5cab77fb498db738893b0feab9a675188433b7769d826797",
+    "planning/Designs/Special-Toys-Laser-Pointer-Owner-Design-2026-11-12.json": "601b116a3360bef5f675fbd02107776d00be4578cff7893000135adc7903bb77",
+    "planning/Designs/Yarn-Ball-Boss-Interrupt-Approval-2026-11-01.md": "3a0cd5b534652555748c4bcbb2414010066c5fbc3dc2034f3aadd4b8307ac7ce",
+    "planning/Designs/Yarn-Ball-Owner-Design-2026-11-01.json": "08dfa93155ca6f8534767ec1b364d562610afbe250c8a604dea14c72e7956787",
+    "planning/Execution-Return-Protocol.md": "a296ed7465799309b2a52066eab351f6162ac6f699e6071be777181668329f75",
+    "planning/Main-and-Test-Lab-Update-Workflow.md": "60c7adde5b5c3e51dca754ba6c9b4de2b7819b7e1efbd0ac53482d0c0074ebd2",
+    "planning/Studio-Navigation-and-Owner-Handoff-Rule.md": "c7a5e82a96967e5c452aaaa85ee6078ded0a67cae7a8697bef2c3894446a7067",
+    "planning/Tower-Design-Checklist.md": "be7559120d0d34f6a03e5b69fd586587eef10f572dc71642a3795199c85e68ed"
+  },
+  "rootDocs": {
+    ".gitattributes": "eb863502b510313030339e7d9a1dc15408ba3f153e022a50edff123a413e7787",
+    ".gitignore": "4208be35ea31a35ee5b47623e3d7b27db85171839ef7be2b32947a2e1a28de67",
+    "README.md": "ce975aeab08c30bc05b0ec9a896cc3fbcc11b3a5660138342e6bb936498586b7"
+  },
+  "documentUpdates": {
+    "README.md": {
+      "previous": "867cb260c8ddb2df055d88da267c6c34ba5a2004400ef0388981cb49e5b6ad62",
+      "append": "Clone-entry.md"
+    },
+    "planning/Main-and-Test-Lab-Update-Workflow.md": {
+      "previous": "e858c195ffee67133030bcbe6f8e4eee4dabd738514dc7fa8302e36d1445290b",
+      "append": "Engineering-Rules.md"
+    }
+  },
+  "activeClientHeadroom": {
+    "TestLab": {
+      "minimumHeld": 20,
+      "maximumChunkRegisters": 200,
+      "maximumDirectNames": 183
+    },
+    "Main": {
+      "minimumHeld": 24,
+      "maximumChunkRegisters": 200,
+      "maximumDirectNames": 163
+    }
+  }
+}

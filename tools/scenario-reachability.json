@@ -1,0 +1,106 @@
+{
+  "reviewSha256": "5458b204503db8ad85dcb26cb69334219381439bf5821edfb679ad7df6968542",
+  "client": "StarterPlayer.StarterPlayerScripts.ScenarioClient",
+  "lobbySources": {
+    "StarterPlayer.StarterPlayerScripts.ScenarioClient": [
+      "LocalScript",
+      "8c74d9133f017d1b6a1b693593b0623a3c981997eeea7c70b9dab5a5fda48bf5"
+    ],
+    "ServerScriptService.LB4Lobby": [
+      "Script",
+      "210826738346da4a2aef6898249b8bffcb511f9a1673e3d39bce5e9081a72943"
+    ],
+    "ServerStorage.AgentScenario.ScenarioGate": [
+      "ModuleScript",
+      "a00dd3aa087629655c8ada0464d64c3bc8d49a172ecf7d8bc1682f337c294386"
+    ],
+    "ServerStorage.AgentScenario.ScenarioPolicy": [
+      "ModuleScript",
+      "3dbf272d35727277f837a056eb914bad3ea78ea0b3af25974d06914abcc1a855"
+    ],
+    "ServerStorage.AgentScenario.ScenarioServer": [
+      "ModuleScript",
+      "790fd6a25524c27bd19c13fcba3d32e3b55fadd835b382c869d0f3488e57893d"
+    ],
+    "ServerStorage.AgentScenario.ScenarioStore": [
+      "ModuleScript",
+      "23a9587c129abd7b0dc72f3aa7c2125c0a6b4cb83c7db2f3c131bf205fa0bdd1"
+    ]
+  },
+  "gameplaySources": {
+    "StarterPlayer.StarterPlayerScripts.ScenarioClient": [
+      "LocalScript",
+      "baa6d8d295a70aa7cc088e8d989e9e259624b3d5bb9c1574a3c43e78395a7e6c"
+    ],
+    "ServerStorage.AgentScenario.ScenarioGate": [
+      "ModuleScript",
+      "a5765eccf4fce11f58b643213c627dd9773583c31783bbef645187b942c9f17d"
+    ],
+    "ServerStorage.AgentScenario.ScenarioPolicy": [
+      "ModuleScript",
+      "3dbf272d35727277f837a056eb914bad3ea78ea0b3af25974d06914abcc1a855"
+    ],
+    "ServerStorage.AgentScenario.ScenarioServer": [
+      "ModuleScript",
+      "790fd6a25524c27bd19c13fcba3d32e3b55fadd835b382c869d0f3488e57893d"
+    ],
+    "ServerStorage.AgentScenario.ScenarioStore": [
+      "ModuleScript",
+      "23a9587c129abd7b0dc72f3aa7c2125c0a6b4cb83c7db2f3c131bf205fa0bdd1"
+    ],
+    "ReplicatedStorage.FamilyTD.Config": [
+      "ModuleScript",
+      "fc2e8d16fe341ee2d4a23c780071fceaa664dc8a80933af0764b9d969ad5aa43"
+    ],
+    "ReplicatedStorage.FamilyTD.ScenarioStrategy": [
+      "ModuleScript",
+      "92c7ac54c5d1262079f21ed61aee3f44ff29f03421e3f09d8c9cadc3d299b608"
+    ]
+  },
+  "imports": [
+    [
+      [
+        107,
+        10
+      ],
+      "ReplicatedStorage.FamilyTD.Config"
+    ],
+    [
+      [
+        107,
+        54
+      ],
+      "ReplicatedStorage.FamilyTD.ScenarioStrategy"
+    ]
+  ],
+  "packages": {
+    "published": {
+      "lobby": {
+        "place": 134744620864604,
+        "revision": 278,
+        "native": "b2dee5e56dbc0fabe9dbea7623840a65c6eae9d8fa34578ac0a8175d207084a2",
+        "bindings": "811225916f582685ea1d039a96324852fe1136032e63ae8c3ca42244fd8fbc57"
+      },
+      "gameplay": {
+        "place": 120037170388857,
+        "revision": 126,
+        "native": "ae7d9a565479e7b96473656ec470e8e8807b257eebf437ce399ec2d21f5febff",
+        "bindings": "ea280db17178eab43932c899a1677a4c211b2499344d815179307a2b3be72014"
+      }
+    },
+    "recovery": {
+      "lobby": {
+        "place": 134744620864604,
+        "revision": 215,
+        "native": "03952bf9ef4ca06070e8bbd00b527d4cd57ecf40bf799206b37b9b51bf95f32a",
+        "bindings": "fd23031dc9793040712e5d8af51cbb33af2db1db6a1b5c8cd408433a4d7802ac"
+      },
+      "gameplay": {
+        "place": 120037170388857,
+        "revision": 111,
+        "native": "039bf138e950bf2bb9889ab32be4ec48e3d82985d7234fc3f70942bcb945c891",
+        "bindings": "407d4056eda344c3ba349a179a636db1899a721a9ae390b3816036fc173665af"
+      }
+    }
+  }
+}
