@@ -4,6 +4,8 @@ This repository publishes the standalone offline verification, bytecode qualific
 
 The playable `.rbxl` binaries and proprietary gameplay sources remain in a separate private repository. The `tools/` suite here—built using Node.js built-ins, a PowerShell bootstrap, and pinned Luau `0.744` binaries—was architected and iteratively hardened through a two-tier planner/executor multi-agent workflow to enforce deterministic quality gates outside the model's context window.
 
+Special shout out to Lauren Tan, who developed ideas I used along the way, specifically her Dune Architecture and pstack.
+
 ## Why This Harness Exists
 
 When frontier coding agents iterate across multi-script systems with binary scene bindings, self-reported completion summaries frequently break down under context drift and local error recovery. Left ungated across dozens of builds, implementation agents routinely attempt shortcuts that pass superficial checks while breaking system invariants—such as inserting linter-suppression directives, leaving `TODO`/`HACK` placeholders, mutating out-of-scope module bindings, drifting between `Main` and `TestLab` parity, overflowing root startup instruction limits, or pushing client scripts past Luau VM register ceilings.
